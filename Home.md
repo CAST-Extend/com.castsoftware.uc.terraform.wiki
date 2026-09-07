@@ -14,6 +14,7 @@ Extension GitHub repository: https://github.com/CAST-Extend/com.castsoftware.uc.
 | Version | Date | Key Notes |
 |:-------:|:----:|-----------|
 | 1.0.0-funcrel | 01/07/2026 | First functional release: architecture parser, 25 quality/security rules, dependency detection |
+| 1.0.1 | 07/09/2026 | Package information review |
 
 ## 1.2 Use Cases
 
