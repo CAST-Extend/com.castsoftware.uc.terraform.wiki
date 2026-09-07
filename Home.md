@@ -121,7 +121,7 @@ Proceed as with any standard CAST AIP analysis. No special configuration is requ
 | Date | Version | Notes |
 |------|---------|-------|
 | 01/07/2026 | 1.0.0 | First release |
-| 09/07/2026 | 1.0.1 | Package information review |
+| 09/09/2026 | 1.0.1 | Package information review |
 
 ---
 
