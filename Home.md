@@ -17,6 +17,8 @@ Extension GitHub repository: https://github.com/CAST-Extend/com.castsoftware.uc.
 | 1.0.1 | 07/09/2026 | Package information review |
 | 1.0.2 | 17/07/2026 | Corrected wrong object IDs (out of range) |
 | 1.0.3 | 23/07/2026 | Exception management debug |
+| 1.0.4 | 01/10/2026 | Installation debug |
+
 
 ## 1.2 Use Cases
 
